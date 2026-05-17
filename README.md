@@ -103,3 +103,7 @@ do-deepagents-skill/
 ## 许可证
 
 本项目遵循相关开源许可证。
+
+## 特别感谢
+
+https://linux.do 社区
